@@ -1,5 +1,7 @@
 # Market Basket Analysis: What Sells Together?
 
+![Animated illustration: Shelves, baskets, product links](https://raw.githubusercontent.com/Haven-Pham/Haven-Pham/main/assets/scenes/market-basket-analysis.svg)
+
 [![Reproducibility check](https://github.com/Haven-Pham/market-basket-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/Haven-Pham/market-basket-analysis/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
